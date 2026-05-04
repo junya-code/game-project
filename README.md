@@ -6,3 +6,6 @@
 
 
 👉 [ここをクリックしてブラウザでプレイ！](https://junya-code.github.io/pyxel_trials/)
+
+Pyxelの「著作権」と「ライセンス全文」
+https://github.com/kitao/pyxel/blob/main/LICENSE
